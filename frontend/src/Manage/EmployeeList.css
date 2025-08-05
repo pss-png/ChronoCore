@@ -1,0 +1,120 @@
+/* Employee List Dark Theme Styles */
+.employee-list-container {
+  background: linear-gradient(135deg, #000000, #0a0a0a);
+  min-height: 100vh;
+  padding: 5rem 2rem;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.employee-list-title {
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
+
+.employee-list-description {
+  font-size: 1.25rem;
+  text-align: center;
+  color: #bbbbbb;
+  margin-bottom: 3rem;
+}
+
+.table-container {
+  overflow-x: auto;
+  background-color: #111111;
+  padding: 2rem;
+  border-radius: 1rem;
+  border: 1px solid #1f1f1f;
+}
+
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #ffffff;
+}
+
+.employee-table th, 
+.employee-table td {
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 1px solid #333333;
+}
+
+.employee-table th {
+  background-color: #1a1a1a;
+  color: #00ffff;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.employee-table tbody tr:hover {
+  background-color: #1c1c1c;
+}
+
+/* Button Styles */
+.edit-btn, .delete-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.4rem;
+  font-weight: 500;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  margin: 0 0.2rem;
+}
+
+.edit-btn {
+  background-color: #00ff99;
+  color: #000;
+}
+
+.edit-btn:hover {
+  background-color: #00cc7a;
+  box-shadow: 0 0 10px rgba(0, 255, 153, 0.5);
+}
+
+.delete-btn {
+  background-color: #ff4c4c;
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background-color: #cc0000;
+  box-shadow: 0 0 10px rgba(255, 76, 76, 0.5);
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .employee-list-container {
+    padding: 3rem 1rem;
+  }
+  
+  .employee-list-title {
+    font-size: 2rem;
+  }
+  
+  .employee-list-description {
+    font-size: 1rem;
+  }
+  
+  .table-container {
+    padding: 1rem;
+  }
+  
+  .employee-table th,
+  .employee-table td {
+    padding: 0.5rem;
+    font-size: 0.85rem;
+  }
+  
+  .edit-btn,
+  .delete-btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+  }
+}
